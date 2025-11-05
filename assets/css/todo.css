@@ -1,0 +1,236 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+.containers {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.linked {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+}
+header {
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 10;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+.books {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background: linear-gradient(135deg, #6a48f5, #970db3);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #855be7;
+}
+.logo img {
+  width: 32px;
+  height: 32px;
+  margin-right: 0.5rem;
+}
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+.nav-links a {
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: #5e3bd8;
+}
+.signup-btn {
+  background: linear-gradient(135deg, #6a48f5, #970db3);
+  color: #fff;
+  padding: 0.5rem 1.25rem;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+.signup-btn:hover {
+  transform: scale(1.05);
+}
+
+.hero {
+  background: linear-gradient(135deg, #6a48f5, #970db3);
+  color: #fff;
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero-icon {
+  width: 80px;
+  height: 80px;
+  background: #f9f2fa;
+  opacity: 0.7;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto auto 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.hero-icon p {
+  font-size: larger;
+}
+.hero h1 {
+  font-size: 2.75rem;
+  margin-bottom: 0.75rem;
+}
+.hero p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+}
+
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 3rem 0;
+}
+.col {
+  flex: 1;
+  min-width: 300px;
+}
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.card h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+.card p {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.features li::before {
+  content: "✔";
+  color: #5e3bd8;
+  font-weight: bold;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: border 0.2s;
+}
+.login-form input:focus {
+  outline: none;
+  border-color: #5e3bd8;
+}
+.login-form .checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+.login-form .checkbox input {
+  margin: 0;
+}
+.login-btn {
+  background: linear-gradient(135deg, #5e3bd8, #8c6ff0);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.login-btn:hover {
+  transform: scale(1.02);
+}
+.login-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.login-links a {
+  color: #5e3bd8;
+}
+
+footer {
+  text-align: center;
+  padding: 8px;
+  background-color: #777;
+  color: white;
+  font-size: 0.9rem;
+}
